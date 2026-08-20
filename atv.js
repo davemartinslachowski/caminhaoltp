@@ -10,6 +10,7 @@ class Funcionario {
   }
 }
 
+
 class Professor extends Funcionario {
   constructor(nome, salario, disciplina) {
     super(nome, salario);
